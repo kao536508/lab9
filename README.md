@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: Kao Suta
+# STUDENT ID: 690610744
